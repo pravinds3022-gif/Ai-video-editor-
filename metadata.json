@@ -1,0 +1,8 @@
+{
+  "name": "KathaToon Studio",
+  "description": "Free 2D Stickman and 3D Cartoon Video Maker in Marathi, Hindi, and English for YouTube and Shorts (1 to 5 minutes).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
